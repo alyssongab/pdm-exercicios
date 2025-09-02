@@ -1,0 +1,3 @@
+nome:Alysson
+idade:22
+cidade:Manaus
